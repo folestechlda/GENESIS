@@ -1,0 +1,1 @@
+# backend/alembic_master/versions/  (pasta vazia, sem ficheiros)
